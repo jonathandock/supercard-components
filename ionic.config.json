@@ -1,0 +1,7 @@
+{
+  "name": "supercard-components",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

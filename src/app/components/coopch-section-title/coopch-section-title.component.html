@@ -1,0 +1,22 @@
+<ion-item color="light" lines="none">
+  <ion-label
+    [class.has-info]="!!info()"
+    class="ion-display-flex ion-align-items-baseline"
+  >
+    @if(info()) {
+    <ion-text class="info" color="danger">{{ info() }}</ion-text>
+    }
+
+    <h1>{{ title() }}</h1>
+    @if(chip()) {
+    <ion-chip>
+      {{ chip() }} @if(icon()) {
+      <ion-icon [name]="icon()"></ion-icon>
+      }
+    </ion-chip>
+    }
+  </ion-label>
+  @if(button()) {
+  <ion-button fill="clear" slot="end">{{ button() }}</ion-button>
+  }
+</ion-item>
